@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Day 7-Task 1:Navigation Bar</title>
+
+<style>
+    
+    body {
+        font-family: Arial, sans-serif;
+    }
+
+    .navbar {
+        background: #333;
+        padding: 15px 30px;
+        color: white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .navbar .logo {
+        font-size: 22px;
+        font-weight: bold;
+    }
+
+    .navbar ul {
+        list-style: none;
+        display: flex;
+        gap: 25px;
+    }
+
+    .navbar ul li a {
+        text-decoration: none;
+        color: white;
+        font-size: 16px;
+        transition: 0.3s;
+    }
+
+    .navbar ul li a:hover {
+        color: #00e6a8;
+    }
+
+    
+    @media(max-width: 600px) {
+        .navbar ul {
+            gap: 15px;
+        }
+    }
+</style>
+
+</head>
+<body>
+
+<div class="navbar">
+    <div class="logo">MyWebsite</div>
+
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</div>
+
+</body>
+</html>

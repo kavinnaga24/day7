@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Task 7</title>
+
+<style>
+    
+
+    body {
+        font-family: Arial, sans-serif;
+        background: #f3f3f3;
+        padding: 40px;
+        display: flex;
+        justify-content: center;
+    }
+
+    
+    .forms-container {
+        display: flex;
+        gap: 30px;              
+        background: transparent;
+        flex-wrap: wrap;          
+    }
+
+   
+    .form-box {
+        background: white;
+        padding: 30px;
+        width: 320px;
+        border-radius: 12px;
+        box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .form-box h2 {
+        margin-bottom: 15px;
+        font-size: 22px;
+        text-align: center;
+    }
+
+    .form-box label {
+        display: block;
+        margin-top: 12px;
+        font-size: 14px;
+        font-weight: bold;
+    }
+
+    .form-box input {
+        width: 100%;
+        padding: 10px;
+        margin-top: 6px;
+        border: 1px solid grey;
+        border-radius: 6px;
+        font-size: 14px;
+    }
+
+    .btn {
+        width: 100%;
+        margin-top: 20px;
+        padding: 12px;
+        background: orange;
+        border: none;
+        color: white;
+        font-size: 16px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: orangered;
+        transform: scale(1.03);
+    }
+
+</style>
+</head>
+<body>
+
+<div class="forms-container">
+
+    <div class="form-box">
+        <h2>Login</h2>
+        <label>Email</label>
+        <input type="email" placeholder="Enter email">
+
+        <label>Password</label>
+        <input type="password" placeholder="Enter password">
+
+        <button class="btn">Login</button>
+    </div>
+
+    
+    <div class="form-box">
+        <h2>Sign Up</h2>
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter full name">
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter email">
+
+        <label>Password</label>
+        <input type="password" placeholder="Create password">
+
+        <button class="btn">Sign Up</button>
+    </div>
+
+</div>
+
+</body>
+</html>

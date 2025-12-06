@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flexbox Contact Section</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f5f5f5;
+        padding: 40px;
+    }
+
+    .contact-section {
+        display: flex;                  
+        gap: 20px;                     
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        border: 2px solid #ddd;      
+    }
+
+
+    .map {
+        flex: 1;
+    }
+
+    .map iframe {
+        width: 100%;
+        height: 320px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+    }
+
+    .contact-form {
+        flex: 1;
+        background: lightcyan;           
+        border: 1px solid #ccc;
+        border-radius: 10px;
+        padding: 20px;                
+    }
+
+    .contact-form h2 {
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        border: 1px solid #bbb;
+        border-radius: 6px;
+        font-size: 15px;
+    }
+
+    .contact-form button {
+        width: 100%;
+        padding: 12px;
+        background: #3a7bd5;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    .contact-form button:hover {
+        background: #2769b5;
+    }
+
+   
+    @media (max-width: 768px) {
+        .contact-section {
+            flex-direction: column;
+        }
+    }
+</style>
+
+</head>
+<body>
+
+<div class="contact-section">
+
+    <div class="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d62882.637883622854!2d78.33944025449216!3d9.920223616006368!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1764944965127!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </iframe>
+    </div>
+
+    <div class="contact-form">
+        <h2>Contact Us</h2>
+
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Email Address">
+        <textarea rows="4" placeholder="Your Message"></textarea>
+
+        <button>Send Message</button>
+    </div>
+
+</div>
+
+</body>
+</html>
